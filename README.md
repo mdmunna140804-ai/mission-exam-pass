@@ -5,7 +5,7 @@
 Free HSC Commerce exam practice app for students — সবার জন্য ফ্রি, যাতে সবাই পড়তে পারে।
 
 > 🎓 **শুধুমাত্র HSC Commerce ছাত্র-ছাত্রীদের জন্য। এখানে Finance subject নেই।**
-> Subject: বাংলা দ্বিতীয় পত্র, English দ্বিতীয় পত্র, হিসাববিজ্ঞান দ্বিতীয় পত্র, ব্যবসায় সংগঠন ও ব্যবস্থাপনা দ্বিতীয় পত্র, Production Management & Marketing দ্বিতীয় পত্র, অর্থনীতি দ্বিতীয় পত্র, ICT।
+> Subject: বাংলা দ্বিতীয় পত্র, English দ্বিতীয় পত্র, হিসাববিজ্ঞান দ্বিতীয় পত্র, ব্যবসায় সংগঠন ও ব্যবস্থাপনা দ্বিতীয় পত্র, প্রোডাকশন ম্যানেজমেন্ট ও মার্কেটিং দ্বিতীয় পত্র, অর্থনীতি দ্বিতীয় পত্র, ICT।
 
 ## Download
 [⬇️ Mission Exam Pass APK download করো](https://raw.githubusercontent.com/mdmunna140804-ai/mission-exam-pass/main/mission-exam-pass.apk)
@@ -13,7 +13,7 @@ Free HSC Commerce exam practice app for students — সবার জন্য �
 Download করে install দিলেই হবে। কোনো টাকা লাগবে না, কোনো account লাগবে না।
 
 ## যা যা আছে
-- HSC Commerce-এর 7টা subject (বাংলা, English, হিসাববিজ্ঞান, ব্যবসায় সংগঠন ও ব্যবস্থাপনা, Production Management & Marketing, অর্থনীতি — দ্বিতীয় পত্র, আর ICT)
+- HSC Commerce-এর 7টা subject (বাংলা, English, হিসাববিজ্ঞান, ব্যবসায় সংগঠন ও ব্যবস্থাপনা, প্রোডাকশন ম্যানেজমেন্ট ও মার্কেটিং, অর্থনীতি — দ্বিতীয় পত্র, আর ICT)
 - Chapter-wise MCQ / CQ practice
 - Mixed MCQ / Mixed CQ
 - Board-style (AI-created) ও AI Created প্রশ্নের আলাদা folder

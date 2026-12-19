@@ -1,0 +1,33 @@
+# Mission Exam Pass 🎓
+
+**This app was created by Mohammad Munna.**
+
+Free HSC Commerce exam practice app for students — সবার জন্য ফ্রি, যাতে সবাই পড়তে পারে।
+
+> 🎓 **শুধুমাত্র HSC Commerce ছাত্র-ছাত্রীদের জন্য। এখানে Finance subject নেই।**
+> Subject: বাংলা দ্বিতীয় পত্র, English দ্বিতীয় পত্র, হিসাববিজ্ঞান দ্বিতীয় পত্র, ব্যবসায় সংগঠন ও ব্যবস্থাপনা দ্বিতীয় পত্র, Production Management & Marketing দ্বিতীয় পত্র, অর্থনীতি দ্বিতীয় পত্র, ICT।
+
+## Download
+[⬇️ Mission Exam Pass APK download করো](https://raw.githubusercontent.com/mdmunna140804-ai/mission-exam-pass/main/mission-exam-pass.apk)
+
+Download করে install দিলেই হবে। কোনো টাকা লাগবে না, কোনো account লাগবে না।
+
+## যা যা আছে
+- HSC Commerce-এর 7টা subject (বাংলা, English, হিসাববিজ্ঞান, ব্যবসায় সংগঠন ও ব্যবস্থাপনা, Production Management & Marketing, অর্থনীতি — দ্বিতীয় পত্র, আর ICT)
+- Chapter-wise MCQ / CQ practice
+- Mixed MCQ / Mixed CQ
+- Board-style (AI-created) ও AI Created প্রশ্নের আলাদা folder
+- Board 2026 pattern-এ full exam mode
+- English grammar + writing practice, বাংলা ব্যাকরণ + নির্মিতি + প্রবন্ধ
+- Study timer / alarm
+- Score, streak আর weak chapter tracking
+
+## Offline + Online
+সব practice **offline**-এই চলে — internet লাগে না। Internet থাকলে app নিজে check করে নতুন version এসেছে কিনা; update দিলে score/progress মুছে না।
+
+## Privacy ও safety
+- কোনো user data collect করা হয় না, কোনো analytics নেই
+- Internet permission (update check/download-এর জন্য) আর install permission (app-এর ভিতর থেকে এক চাপে update install করার জন্য)
+- App-টা যাতে কারো ক্ষতি না করে, সেজন্য official signature ছাড়া বদলানো copy চলবে না
+
+সবার উপকার হোক, কেউ যেন ক্ষতিগ্রস্ত না হয় — এই উদ্দেশ্যেই app-টা সবার জন্য খোলা। ❤️

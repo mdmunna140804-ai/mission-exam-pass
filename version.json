@@ -1,7 +1,8 @@
 {
- "versionCode": 74,
- "versionName": "74.0",
+ "versionCode": 75,
+ "versionName": "75.0",
  "apkUrl": "https://raw.githubusercontent.com/mdmunna140804-ai/mission-exam-pass/main/mission-exam-pass.apk.b64",
+ "sha256": "b144483d19a3c590ece9e4ccb1c0e008ee4c31eb121df8b7cb7d3d18aa5ba947",
  "blocked": false,
- "message": "অ্যাপটি আপডেট করুন — app খুললেই নতুন design-এর home আসবে, আগের মতো পুরোনো screen নয়। Score/progress মুছবে না।"
+ "message": "অ্যাপটি আপডেট করুন — Back button উপরে বামে, English/বাংলা একটাই folder, PDF Download নতুন design-এ। Score/progress মুছবে না।"
 }

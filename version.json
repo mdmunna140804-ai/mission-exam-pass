@@ -1,7 +1,7 @@
 {
- "versionCode": 72,
- "versionName": "72.0",
+ "versionCode": 73,
+ "versionName": "73.0",
  "apkUrl": "https://raw.githubusercontent.com/mdmunna140804-ai/mission-exam-pass/main/mission-exam-pass.apk.b64",
  "blocked": false,
- "message": "অ্যাপটি আপডেট করুন — duplicate folder সরানো হয়েছে, folder design ঠিক করা হয়েছে, class stream app-এর ভিতরেই চলবে। Score/progress মুছবে না।"
+ "message": "অ্যাপটি আপডেট করুন — app খুলতে দেরি আর folder ঘাঁটার মাঝখানে card/home চলে আসার bug ঠিক করা হয়েছে, update download-এ এখন % দেখাবে। Score/progress মুছবে না।"
 }

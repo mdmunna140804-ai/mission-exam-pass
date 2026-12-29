@@ -1,7 +1,7 @@
 {
- "versionCode": 59,
- "versionName": "59.0",
+ "versionCode": 60,
+ "versionName": "60.0",
  "apkUrl": "https://raw.githubusercontent.com/mdmunna140804-ai/mission-exam-pass/main/mission-exam-pass.apk.b64",
  "blocked": false,
- "message": "অ্যাপটি আপডেট করুন — এটা শেষ বড় update: প্রতিটা subject-এ board pattern + মোট MCQ/CQ সংখ্যা + 'কতটা পড়লে ভালো হবে' guide, missing 2টা chapter যোগ, revision plan, writing timer/word counter, progress backup — কোনো প্রশ্ন delete হয়নি, সব practice আগের মতোই আছে। Score/progress মুছবে না।"
+ "message": "অ্যাপটি আপডেট করুন — নতুন 📖 মুখস্থ পড়ো (উত্তরসহ) mode: প্রতিটা subject-এর folder-এ MCQ, CQ, English grammar/writing, বাংলা — সব প্রশ্নের সঠিক উত্তর/model পাশাপাশি দিয়ে scroll করে মুখস্থ পড়া যাবে, আর প্রতিটা প্রশ্নে 💡 কিভাবে হলো বুঝাও button চাপলেই ধাপে ধাপে ব্যাখ্যা (offline-এও চলবে)। ভুল প্রশ্নের খাতা আর result screen থেকেও সরাসরি উত্তরসহ পড়া যাবে। কোনো প্রশ্ন delete হয়নি, test/practice আগের মতোই আছে। Score/progress মুছবে না।"
 }

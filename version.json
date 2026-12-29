@@ -1,7 +1,7 @@
 {
- "versionCode": 62,
- "versionName": "62.0",
+ "versionCode": 63,
+ "versionName": "63.0",
  "apkUrl": "https://raw.githubusercontent.com/mdmunna140804-ai/mission-exam-pass/main/mission-exam-pass.apk.b64",
  "blocked": false,
- "message": "অ্যাপটি আপডেট করুন — Back button এখন মোবাইলের মতো একদম পাশে (নিচের বাম কোণে) সবসময় থাকবে, scroll করলেও জায়গায় থাকবে। Progress Backup আর streak freeze-এর লেখা সরিয়ে দেওয়া হয়েছে। কোনো প্রশ্ন delete হয়নি, count আগের মতোই আছে। Score/progress মুছবে না।"
+ "message": "অ্যাপটি আপডেট করুন — সব ধরনের Vocabulary (2,100+), প্রতিদিন 10 MCQ Challenge, লেখার size বড়-ছোট, আর website-এও app-এর মতো পড়ার ব্যবস্থা যোগ হয়েছে। কোনো প্রশ্ন delete হয়নি। Score/progress মুছবে না।"
 }

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mission Exam Pass — Website-এই পড়ো | Mohammad Munna</title>
+<meta name="description" content="Mission Exam Pass website version — install ছাড়াই browser-এ HSC Commerce MCQ CQ practice। সম্পূর্ণ ফ্রি, সবার জন্য।">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0e4d64"><link rel="apple-touch-icon" href="icon.svg">
+<style>body{font-family:system-ui,sans-serif;background:linear-gradient(160deg,#0b2a4a,#0a7c86);color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px}h1{font-size:30px}p{font-size:17px;line-height:1.6;opacity:.92}</style>
+</head><body><div><h1>🎓 Mission Exam Pass</h1><p id="msg">পড়ার page load হচ্ছে bro… একটু অপেক্ষা করো।<br>সম্পূর্ণ ফ্রি • সবার জন্য • কোনো account লাগবে না</p></div>
+<script>
+(async function(){
+try{
+var parts=[];
+for(var i=0;i<2;i++){var r=await fetch("study-data-"+i+".txt");if(!r.ok)throw new Error("load");parts.push(await r.text());}
+var bin=atob(parts.join(""));var bytes=new Uint8Array(bin.length);
+for(var j=0;j<bin.length;j++)bytes[j]=bin.charCodeAt(j);
+var stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+var html=await new Response(stream).text();
+document.open();document.write(html);document.close();
+}catch(e){document.getElementById("msg").innerHTML="Load হয়নি bro — internet check করে page-টা refresh করো।<br>একবার load হলে offline-ও চলবে।";}
+})();
+</script></body></html>

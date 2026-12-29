@@ -1,7 +1,7 @@
 {
- "versionCode": 71,
- "versionName": "71.0",
+ "versionCode": 72,
+ "versionName": "72.0",
  "apkUrl": "https://raw.githubusercontent.com/mdmunna140804-ai/mission-exam-pass/main/mission-exam-pass.apk.b64",
  "blocked": false,
- "message": "অ্যাপটি আপডেট করুন — নতুন teal-green design এসেছে, আর Profile-এ auto নামের সমস্যা ঠিক করা হয়েছে: এখন নামের ঘর খালি থাকবে, নিজে নাম বসালেই দেখাবে। Score/progress মুছবে না।"
+ "message": "অ্যাপটি আপডেট করুন — duplicate folder সরানো হয়েছে, folder design ঠিক করা হয়েছে, class stream app-এর ভিতরেই চলবে। Score/progress মুছবে না।"
 }

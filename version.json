@@ -1,7 +1,7 @@
 {
- "versionCode": 61,
- "versionName": "61.0",
+ "versionCode": 62,
+ "versionName": "62.0",
  "apkUrl": "https://raw.githubusercontent.com/mdmunna140804-ai/mission-exam-pass/main/mission-exam-pass.apk.b64",
  "blocked": false,
- "message": "অ্যাপটি আপডেট করুন — English আর বাংলা folder-এর ভুল লেখা ঠিক করা হয়েছে: board-এ এই দুই subject-এ MCQ/CQ নেই, তাই এখন English-এ Grammar practice 630টা • Writing 315টা আর বাংলায় ব্যাকরণ + নির্মিতি practice 545টা লেখা থাকবে। কোনো প্রশ্ন delete হয়নি, count আগের মতোই আছে। Score/progress মুছবে না।"
+ "message": "অ্যাপটি আপডেট করুন — Back button এখন মোবাইলের মতো একদম পাশে (নিচের বাম কোণে) সবসময় থাকবে, scroll করলেও জায়গায় থাকবে। Progress Backup আর streak freeze-এর লেখা সরিয়ে দেওয়া হয়েছে। কোনো প্রশ্ন delete হয়নি, count আগের মতোই আছে। Score/progress মুছবে না।"
 }

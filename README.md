@@ -8,7 +8,7 @@ Free HSC Commerce exam practice app for students — সবার জন্য �
 > Subject: বাংলা দ্বিতীয় পত্র, English দ্বিতীয় পত্র, হিসাববিজ্ঞান দ্বিতীয় পত্র, ব্যবসায় সংগঠন ও ব্যবস্থাপনা দ্বিতীয় পত্র, প্রোডাকশন ম্যানেজমেন্ট ও মার্কেটিং দ্বিতীয় পত্র, অর্থনীতি দ্বিতীয় পত্র, ICT।
 
 ## Download
-[⬇️ Mission Exam Pass APK download করো](https://raw.githubusercontent.com/mdmunna140804-ai/mission-exam-pass/main/mission-exam-pass.apk)
+[⬇️ Mission Exam Pass app download করো — এক button-এই APK নামবে](https://mdmunna140804-ai.github.io/mission-exam-pass/)
 
 Download করে install দিলেই হবে। কোনো টাকা লাগবে না, কোনো account লাগবে না।
 

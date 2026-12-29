@@ -10,6 +10,9 @@
 <meta property="og:description" content="Free HSC Commerce practice app by Mohammad Munna — 2,700+ MCQ, 500+ CQ, board pattern mock, offline. Download free.">
 <meta property="og:type" content="website">
 <meta name="robots" content="index, follow">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0e4d64">
+<link rel="apple-touch-icon" href="icon.svg">
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
   body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans Bengali',sans-serif;background:linear-gradient(160deg,#0b2a4a 0%,#0e4d64 55%,#0a7c86 100%);color:#fff;min-height:100vh;padding:28px 18px 40px}
@@ -29,6 +32,7 @@
   .subjects li::before{content:"📘 "}
   .steps li::before{content:"👉 "}
   footer{text-align:center;opacity:.85;font-size:15px;margin-top:26px;line-height:1.6}
+  .study{display:block;width:100%;text-align:center;background:#16a34a;color:#fff;font-size:22px;font-weight:800;padding:18px;border:none;border-radius:16px;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35);text-decoration:none;margin-top:14px}
 </style>
 </head>
 <body>
@@ -39,6 +43,13 @@
 
   <button class="dl" id="dlBtn" onclick="downloadApp()">⬇️ App Download করো (Free)</button>
   <p class="note" id="dlNote">Button চাপলেই APK নামবে • Android phone-এ install করা যাবে</p>
+  <a class="study" href="study.html">🌐 Website-এই পড়ো (install ছাড়া)</a>
+  <p class="note">App install না করেও browser-এই সব পড়া/practice করা যাবে • iPhone-এ website থেকেই পড়ো • Home screen-এ install করলে offline-ও চলবে • Progress এই browser-এই save থাকে</p>
+  <div class="card"><h2>🤝 সবার জন্য friendly, সম্পূর্ণ ফ্রি</h2><ul>
+      <li>সবাই পড়তে পারবে — কোনো account লাগবে না, কোনো টাকা লাগবে না</li>
+      <li>তোমার phone-এর কোনো তথ্য নেওয়া হয় না, কোনো ক্ষতিকর কিছু নেই</li>
+      <li>Android-এ app, iPhone-এ website থেকে পড়া যাবে</li>
+  </ul></div>
 
   <div class="card">
     <h2>📚 যেসব subject আছে</h2>
@@ -61,6 +72,8 @@
       <li>Board pattern full mock test, timer সহ</li>
       <li>Chapter-wise practice, ভুলের খাতা, weak chapter tracking</li>
       <li>পরীক্ষার তারিখ ধরে Revision Plan</li>
+      <li>🔤 সব ধরনের Vocabulary 2,100+ — Synonym/Antonym, Idiom, Group Verb, Spelling, অর্থসহ</li>
+      <li>🎯 প্রতিদিন 10 MCQ Challenge + result share</li>
       <li>সব practice offline — internet ছাড়াই চলবে</li>
     </ul>
   </div>

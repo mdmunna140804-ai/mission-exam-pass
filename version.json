@@ -1,8 +1,8 @@
 {
- "versionCode": 78,
- "versionName": "78.0",
+ "versionCode": 79,
+ "versionName": "79.0",
  "apkUrl": "https://raw.githubusercontent.com/mdmunna140804-ai/mission-exam-pass/main/mission-exam-pass.apk.b64",
- "sha256": "edfc949731bcda9b4c26d1bba427c4fcc4541036e665cb785361a00de24afeb7",
+ "sha256": "d406bd0115f193fdc7f5db72375614868cddac90447a9fb370a855ec0154b7b8",
  "blocked": false,
- "message": "অ্যাপটি আপডেট করুন — চট্টগ্রাম শিক্ষা বোর্ডের আসল Notice, thumbnailসহ 119টা Free Class, Munna-র recommendation সবার উপরে। Score/progress মুছবে না।"
+ "message": "অ্যাপটি আপডেট করুন — প্রতিটা Class-এর পাশে PDF button: direct PDF দেখো + download, video app-এর ভিতরেই direct stream, duplicate folder/button সরানো। Score/progress মুছবে না।"
 }

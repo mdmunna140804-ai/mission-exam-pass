@@ -1,8 +1,8 @@
 {
- "versionCode": 75,
- "versionName": "75.0",
+ "versionCode": 76,
+ "versionName": "76.0",
  "apkUrl": "https://raw.githubusercontent.com/mdmunna140804-ai/mission-exam-pass/main/mission-exam-pass.apk.b64",
- "sha256": "b144483d19a3c590ece9e4ccb1c0e008ee4c31eb121df8b7cb7d3d18aa5ba947",
+ "sha256": "5f2e667a03a3f87af83e039e0d8398cf8bd32ffe7b99bd72706a6225ba85d470",
  "blocked": false,
- "message": "অ্যাপটি আপডেট করুন — Back button উপরে বামে, English/বাংলা একটাই folder, PDF Download নতুন design-এ। Score/progress মুছবে না।"
+ "message": "অ্যাপটি আপডেট করুন — ফিনান্স দ্বিতীয় পত্র যোগ হয়েছে, MCQ/CQ অনেক বেড়েছে, MCQ/CQ লাল highlight, Assistant সরাসরি উত্তর দেয়। Score/progress মুছবে না।"
 }

@@ -1,8 +1,8 @@
 {
- "versionCode": 76,
- "versionName": "76.0",
+ "versionCode": 77,
+ "versionName": "77.0",
  "apkUrl": "https://raw.githubusercontent.com/mdmunna140804-ai/mission-exam-pass/main/mission-exam-pass.apk.b64",
- "sha256": "5f2e667a03a3f87af83e039e0d8398cf8bd32ffe7b99bd72706a6225ba85d470",
+ "sha256": "f312a5b39cf18656a37e920d89ad14b866bc770fa511745a8e2bab093ac87e77",
  "blocked": false,
- "message": "অ্যাপটি আপডেট করুন — ফিনান্স দ্বিতীয় পত্র যোগ হয়েছে, MCQ/CQ অনেক বেড়েছে, MCQ/CQ লাল highlight, Assistant সরাসরি উত্তর দেয়। Score/progress মুছবে না।"
+ "message": "অ্যাপটি আপডেট করুন — Profile পরিষ্কার, ছবি বসানো ঠিক হয়েছে, উপরে একটাই Search, Settings এক জায়গায় সব কাজ করে। Score/progress মুছবে না।"
 }

@@ -1,8 +1,20 @@
 {
- "versionCode": 85,
- "versionName": "85.0",
+ "versionCode": 86,
+ "versionName": "86.0",
  "apkUrl": "https://raw.githubusercontent.com/mdmunna140804-ai/mission-exam-pass/main/mission-exam-pass.apk.b64",
- "sha256": "5edce599729b926165867aa6c3a73e4359e324dbcfb44050cc6173fe7d43685f",
+ "sha256": "18eff23ebec3816d5b1329ce2636e23f739cd2e18423d92ab52402e3f35bb63b",
  "blocked": false,
- "message": "অ্যাপটি আপডেট করুন — app খুললেই সরাসরি Navy Royal home, কালো পর্দা/পুরোনো design আর নয়, leaderboard-এ নিজের ছবি দেখাবে। Score/progress মুছবে না।"
+ "message": "অ্যাপটি আপডেট করুন — home সাজানো ক্রমে, আসল exam-mode mock (submit-এর আগে উত্তর নয়), search-এ Banglish/typo চলবে, CQ খালি outline আটকাবে, leaderboard-এ নিজের ছবি। Score/progress মুছবে না।",
+ "apkSizeBytes": 2241406,
+ "permissions": [
+  "INTERNET (update check, leaderboard opt-in, Assistant, YouTube class)",
+  "REQUEST_INSTALL_PACKAGES (app-এর ভিতর থেকে update install)"
+ ],
+ "counts": {
+  "mcq": 6037,
+  "cq": 917,
+  "subjects": 8,
+  "financeMcq": 1006,
+  "financeCq": 154
+ }
 }

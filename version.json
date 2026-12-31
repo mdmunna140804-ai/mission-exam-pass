@@ -1,8 +1,8 @@
 {
- "versionCode": 82,
- "versionName": "82.0",
+ "versionCode": 83,
+ "versionName": "83.0",
  "apkUrl": "https://raw.githubusercontent.com/mdmunna140804-ai/mission-exam-pass/main/mission-exam-pass.apk.b64",
- "sha256": "0e99aae6c1c49cef17ddde1198dc2f08c76b9b58ad1af5028046ef425a6f925c",
+ "sha256": "0281205e41fe2bcb45f65b43d37b75d8e642c316679ef266fc5a646a718ee68a",
  "blocked": false,
- "message": "অ্যাপটি আপডেট করুন — পুরোনো interface আর auto-scroll সমস্যা fix, Navy Royal design। Score/progress মুছবে না।"
+ "message": "অ্যাপটি আপডেট করুন — profile পরিষ্কার, leaderboard-এ user ও ছবি, আগের interface সরানো, Navy Royal design। Score/progress মুছবে না।"
 }

@@ -1,5 +1,5 @@
-const CACHE="mission-exam-pass-v85";
-const ASSETS=["./study.html","./study-data-0.txt","./study-data-1.txt","./index.html","./manifest.webmanifest","./icon.svg"];
+const CACHE="mission-exam-pass-v86";
+const ASSETS=["./study.html","./study-data-0.txt","./study-data-1.txt","./index.html","./404.html","./manifest.webmanifest","./icon.svg","./icon-192.png","./icon-512.png"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()));});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener("fetch",e=>{
@@ -11,3 +11,4 @@ self.addEventListener("fetch",e=>{
     return hit||net;
   }));
 });
+self.addEventListener("message",e=>{if(e.data==="SKIP_WAITING")self.skipWaiting();});

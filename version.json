@@ -1,8 +1,8 @@
 {
- "versionCode": 83,
- "versionName": "83.0",
+ "versionCode": 84,
+ "versionName": "84.0",
  "apkUrl": "https://raw.githubusercontent.com/mdmunna140804-ai/mission-exam-pass/main/mission-exam-pass.apk.b64",
- "sha256": "0281205e41fe2bcb45f65b43d37b75d8e642c316679ef266fc5a646a718ee68a",
+ "sha256": "b4ea3c01dbb35ab8b96693113c7b652d6d85bce1055cfe1d0b92f6dc345055fc",
  "blocked": false,
- "message": "অ্যাপটি আপডেট করুন — profile পরিষ্কার, leaderboard-এ user ও ছবি, আগের interface সরানো, Navy Royal design। Score/progress মুছবে না।"
+ "message": "অ্যাপটি আপডেট করুন — app খুললেই সরাসরি Navy Royal home, কালো পর্দা আর পুরোনো design আর দেখাবে না। Score/progress মুছবে না।"
 }

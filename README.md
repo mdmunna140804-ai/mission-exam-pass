@@ -38,7 +38,7 @@ Download করে install দিলেই হবে। কোনো টাক�
 - 🤖 Gemini Assistant: প্রশ্ন করলে শুধু সেই প্রশ্নের লেখা Google Gemini-তে যায়; photo-check-এ বেছে নেওয়া ছবি শুধু ওই check-এর জন্য
 - ▶️ YouTube Class খুললে video/thumbnail YouTube থেকে load হয় (তখন YouTube তাদের নিয়মে IP/device তথ্য দেখতে পায়)
 - 🔊 Android app-এ neural voice (Edge TTS) চালু থাকলে শোনার লেখা Microsoft-এর service-এ যেতে পারে; offline voice-এ যায় না
-- Internet permission (update check/download, leaderboard opt-in, Assistant, YouTube class-এর জন্য) আর install permission (app-এর ভিতর থেকে এক চাপে update install করার জন্য)
+- Permission মোট ৪টি: INTERNET (update check/download, leaderboard opt-in, Assistant, YouTube class), ACCESS_NETWORK_STATE (online/offline বোঝার জন্য), REQUEST_INSTALL_PACKAGES (app-এর ভিতর থেকে এক চাপে update install), RECORD_AUDIO (শুধু mic বোতাম চাপলে voice-এ প্রশ্ন শোনার জন্য; runtime-এ Allow না করলে mic চলবে না)
 - Update/download-এর আগে version, size, permission ও SHA-256 দেখানো হয়; SHA-256 না মিললে download/install আটকানো হয়
 
 ## পরে আসবে / online version-এ

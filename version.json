@@ -1,11 +1,11 @@
 {
- "versionCode": 86,
- "versionName": "86.0",
+ "versionCode": 87,
+ "versionName": "87.0",
  "apkUrl": "https://raw.githubusercontent.com/mdmunna140804-ai/mission-exam-pass/main/mission-exam-pass.apk.b64",
- "sha256": "18eff23ebec3816d5b1329ce2636e23f739cd2e18423d92ab52402e3f35bb63b",
+ "sha256": "e628cefecc93247bb7aa57b7e4dd163dd6a2dad7fd38f801485c101d82e03ea4",
  "blocked": false,
- "message": "অ্যাপটি আপডেট করুন — home সাজানো ক্রমে, আসল exam-mode mock (submit-এর আগে উত্তর নয়), search-এ Banglish/typo চলবে, CQ খালি outline আটকাবে, leaderboard-এ নিজের ছবি। Score/progress মুছবে না।",
- "apkSizeBytes": 2241406,
+ "message": "অ্যাপটি আপডেট করুন — grammar practice-এ unlimited round, সহজ/Medium/কঠিন level, বাংলা অনুবাদ, vocabulary এখন 2681টি। Score/progress মুছবে না।",
+ "apkSizeBytes": 2265982,
  "permissions": [
   "INTERNET (update check, leaderboard opt-in, Assistant, YouTube class)",
   "REQUEST_INSTALL_PACKAGES (app-এর ভিতর থেকে update install)"
@@ -15,6 +15,7 @@
   "cq": 917,
   "subjects": 8,
   "financeMcq": 1006,
-  "financeCq": 154
+  "financeCq": 154,
+  "vocab": 2681
  }
 }

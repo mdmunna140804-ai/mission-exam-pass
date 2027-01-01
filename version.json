@@ -1,14 +1,16 @@
 {
- "versionCode": 87,
- "versionName": "87.0",
+ "versionCode": 88,
+ "versionName": "88.0",
  "apkUrl": "https://raw.githubusercontent.com/mdmunna140804-ai/mission-exam-pass/main/mission-exam-pass.apk.b64",
- "sha256": "e628cefecc93247bb7aa57b7e4dd163dd6a2dad7fd38f801485c101d82e03ea4",
+ "sha256": "c612495edda33edefa6b3bd1718ad2c930304dc2fab27ff2e64066bb2137fb45",
  "blocked": false,
- "message": "অ্যাপটি আপডেট করুন — grammar practice-এ unlimited round, সহজ/Medium/কঠিন level, বাংলা অনুবাদ, vocabulary এখন 2681টি। Score/progress মুছবে না।",
- "apkSizeBytes": 2265982,
+ "message": "অ্যাপটি আপডেট করুন — Diagnostic test, Mastery Map, Exam-Day checklist, Library hub, Finance parity আর অনেক bug fix এসেছে। Score/progress মুছবে না।",
+ "apkSizeBytes": 2319230,
  "permissions": [
-  "INTERNET (update check, leaderboard opt-in, Assistant, YouTube class)",
-  "REQUEST_INSTALL_PACKAGES (app-এর ভিতর থেকে update install)"
+  "INTERNET (update check/download, leaderboard opt-in, Assistant, YouTube class)",
+  "ACCESS_NETWORK_STATE (online/offline আছে কিনা বোঝার জন্য)",
+  "REQUEST_INSTALL_PACKAGES (app-এর ভিতর থেকে update install)",
+  "RECORD_AUDIO (শুধু mic বোতাম চাপলে voice-এ প্রশ্ন শোনার জন্য; runtime-এ Allow না করলে mic চলবে না)"
  ],
  "counts": {
   "mcq": 6037,
@@ -16,6 +18,7 @@
   "subjects": 8,
   "financeMcq": 1006,
   "financeCq": 154,
-  "vocab": 2681
+  "vocabEntries": 2681,
+  "vocabUnique": 2258
  }
 }

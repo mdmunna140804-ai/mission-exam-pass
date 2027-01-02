@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 base64 -d signing/mission-exam-pass-new-1.0-unsigned.apk.b64 > unsigned.apk
-echo "108b7c19dd723b64aed894db16dd43d4fdcbfc449f1484368c841847221e9248  unsigned.apk" | sha256sum -c -
+echo "c85f20c6ccff78a4903f5f748b3a2fb5579bf5abb0b71caf7ece6822875a3158  unsigned.apk" | sha256sum -c -
 openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in signing/mission-new.keystore.enc -out mission-new.keystore -pass env:KEYSTORE_PASS
 BT="$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)"
 "$BT/apksigner" sign --min-sdk-version 21 --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true --ks mission-new.keystore --ks-key-alias mission --ks-pass env:KEYSTORE_PASS --key-pass env:KEYSTORE_PASS --out mission-exam-pass-new-1.0.apk unsigned.apk

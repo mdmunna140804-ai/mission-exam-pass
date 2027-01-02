@@ -1,11 +1,8 @@
 name: Sign Mission Exam Pass new app
-
 on:
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   sign:
     runs-on: ubuntu-latest
@@ -15,18 +12,9 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
-      - name: Decode and sign
-        env:
+      - env:
           KEYSTORE_PASS: ${{ secrets.KEYSTORE_PASS }}
-        run: |
-          set -euo pipefail
-          base64 -d signing/mission-exam-pass-new-1.0-unsigned.apk.b64 > unsigned.apk
-          echo "7e468e67a4fe5e0d20718712e66ce87468e16f293e14274ea0a00184553a87c3  unsigned.apk" | sha256sum -c -
-          openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in signing/mission-new.keystore.enc -out mission-new.keystore -pass env:KEYSTORE_PASS
-          BT="$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)"
-          "$BT/apksigner" sign --min-sdk-version 21 --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true --ks mission-new.keystore --ks-key-alias mission --ks-pass env:KEYSTORE_PASS --key-pass env:KEYSTORE_PASS --out mission-exam-pass-new-1.0.apk unsigned.apk
-          "$BT/apksigner" verify mission-exam-pass-new-1.0.apk
-          rm -f mission-new.keystore unsigned.apk
+        run: bash signing/publish.sh
       - uses: actions/upload-artifact@v4
         with:
           name: mission-exam-pass-new-1.0-signed

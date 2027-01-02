@@ -6,108 +6,29 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: sign-new-app
-  cancel-in-progress: false
-
 jobs:
   sign:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Set up Java 17
-        uses: actions/setup-java@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: "17"
-
-      - name: Decode unsigned APK and verify checksum
+      - name: Decode and sign
+        env:
+          KEYSTORE_PASS: ${{ secrets.KEYSTORE_PASS }}
         run: |
           set -euo pipefail
           base64 -d signing/mission-exam-pass-new-1.0-unsigned.apk.b64 > unsigned.apk
-          echo "00e1563ddce129c771cd284d43bc779ad8cd315a37c741213390fe684201c363  unsigned.apk" | sha256sum -c -
-          ls -l unsigned.apk
-
-      - name: Prepare keystore (decrypt existing or create once)
-        env:
-          KEYSTORE_PASS: ${{ secrets.KEYSTORE_PASS }}
-        run: |
-          set -euo pipefail
-          if [ -z "${KEYSTORE_PASS:-}" ]; then
-            echo "ERROR: KEYSTORE_PASS secret is not set." >&2
-            exit 1
-          fi
-          if [ "${#KEYSTORE_PASS}" -lt 12 ]; then
-            echo "ERROR: KEYSTORE_PASS must be at least 12 characters (16+ recommended)." >&2
-            exit 1
-          fi
-          if [ -f signing/mission-new.keystore.enc ]; then
-            echo "Encrypted keystore found - decrypting with the secret."
-            if ! openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 \
-                  -in signing/mission-new.keystore.enc \
-                  -out mission-new.keystore -pass env:KEYSTORE_PASS; then
-              echo "ERROR: could not decrypt keystore. The secret does not match" >&2
-              echo "the password the keystore was created with. Stopping so a" >&2
-              echo "different key is never created by accident." >&2
-              exit 1
-            fi
-            echo "KEYSTORE_READY existing"
-          else
-            echo "No encrypted keystore yet - creating the new app key once."
-            printf '%s\n%s\n%s\n%s\n' "$KEYSTORE_PASS" "$KEYSTORE_PASS" "$KEYSTORE_PASS" "$KEYSTORE_PASS" |
-              keytool -genkeypair -keystore mission-new.keystore -alias mission \
-                -keyalg RSA -keysize 2048 -validity 10000 \
-                -dname "CN=Mohammad Munna, O=Mission Exam Pass, C=BD" >/dev/null 2>&1
-            openssl enc -aes-256-cbc -pbkdf2 -iter 600000 -salt \
-              -in mission-new.keystore \
-              -out signing/mission-new.keystore.enc -pass env:KEYSTORE_PASS
-            echo "KEYSTORE_READY created"
-            echo "KEYSTORE_CREATED=1" >> "$GITHUB_ENV"
-          fi
-          chmod 600 mission-new.keystore
-
-      - name: Commit encrypted keystore back (first run only)
-        if: env.KEYSTORE_CREATED == '1'
-        run: |
-          set -euo pipefail
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add signing/mission-new.keystore.enc
-          git commit -m "Add encrypted signing keystore for new app (password-protected)"
-          git push
-
-      - name: Sign and verify APK
-        env:
-          KEYSTORE_PASS: ${{ secrets.KEYSTORE_PASS }}
-        run: |
-          set -euo pipefail
+          echo "49c13b0749da9ca44453465fad8b086cdc9828ac3926a9948de4726007533df4  unsigned.apk" | sha256sum -c -
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in signing/mission-new.keystore.enc -out mission-new.keystore -pass env:KEYSTORE_PASS
           BT="$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)"
-          echo "Using build-tools: $BT"
-          "$BT/apksigner" sign --min-sdk-version 21 \
-            --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true \
-            --ks mission-new.keystore --ks-key-alias mission \
-            --ks-pass env:KEYSTORE_PASS --key-pass env:KEYSTORE_PASS \
-            --out mission-exam-pass-new-1.0.apk unsigned.apk
-          "$BT/apksigner" verify --verbose mission-exam-pass-new-1.0.apk | head -8
-          "$BT/aapt2" dump badging mission-exam-pass-new-1.0.apk | head -1
-          sha256sum mission-exam-pass-new-1.0.apk > mission-exam-pass-new-1.0.apk.sha256
-          ls -l mission-exam-pass-new-1.0.apk
+          "$BT/apksigner" sign --min-sdk-version 21 --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true --ks mission-new.keystore --ks-key-alias mission --ks-pass env:KEYSTORE_PASS --key-pass env:KEYSTORE_PASS --out mission-exam-pass-new-1.0.apk unsigned.apk
+          "$BT/apksigner" verify mission-exam-pass-new-1.0.apk
           rm -f mission-new.keystore unsigned.apk
-
-      - name: Upload signed APK
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4
         with:
           name: mission-exam-pass-new-1.0-signed
-          path: |
-            mission-exam-pass-new-1.0.apk
-            mission-exam-pass-new-1.0.apk.sha256
+          path: mission-exam-pass-new-1.0.apk
           retention-days: 30
-
-      - name: Upload encrypted keystore backup
-        uses: actions/upload-artifact@v4
-        with:
-          name: mission-new-keystore-encrypted-backup
-          path: signing/mission-new.keystore.enc
-          retention-days: 90

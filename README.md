@@ -10,7 +10,9 @@ Free HSC Commerce exam practice app for students — সবার জন্য �
 ## Download
 [⬇️ Mission Exam Pass app download করো — এক button-এই APK নামবে](https://mdmunna140804-ai.github.io/mission-exam-pass/)
 
-Download করে install দিলেই হবে। কোনো টাকা লাগবে না, কোনো account লাগবে না।
+নতুন **Version 1.0**। পুরোনো Mission Exam Pass থাকলে আগে uninstall করে তারপর নতুনটা install করো — সবাই fresh শুরু করবে, পুরোনো progress/backup আসবে না। কোনো টাকা লাগবে না, কোনো account লাগবে না।
+
+Direct APK: https://raw.githubusercontent.com/mdmunna140804-ai/mission-exam-pass/main/mission-exam-pass.apk
 
 ## যা যা আছে
 - HSC Commerce-এর 8টা subject (বাংলা, English, হিসাববিজ্ঞান, ব্যবসায় সংগঠন ও ব্যবস্থাপনা, প্রোডাকশন ম্যানেজমেন্ট ও মার্কেটিং, ফিনান্স, অর্থনীতি — দ্বিতীয় পত্র, আর ICT)
@@ -29,7 +31,7 @@ Download করে install দিলেই হবে। কোনো টাক�
 - ❄️ Streak freeze (সপ্তাহে 1টা, 1 দিন বাদ গেলেও streak ভাঙবে না)
 
 ## Offline + Online
-সব practice **offline**-এই চলে — internet লাগে না। Internet থাকলে app নিজে check করে নতুন version এসেছে কিনা; update দিলে score/progress মুছে না।
+সব practice **offline**-এই চলে — internet লাগে না। Internet থাকলে app নিজে check করে নতুন version এসেছে কিনা।
 
 ## Privacy ও safety
 - সাধারণ practice offline; score/progress/নাম/ছবি নিজের device-এই থাকে, account লাগে না, বিজ্ঞাপন/analytics নেই
@@ -37,7 +39,6 @@ Download করে install দিলেই হবে। কোনো টাক�
 - 💬 Feedback: নিজে লিখে পাঠালে সেই লেখা Cloudflare Worker হয়ে developer-এর কাছে যায়
 - 🤖 Gemini Assistant: প্রশ্ন করলে শুধু সেই প্রশ্নের লেখা Google Gemini-তে যায়; photo-check-এ বেছে নেওয়া ছবি শুধু ওই check-এর জন্য
 - ▶️ YouTube Class খুললে video/thumbnail YouTube থেকে load হয় (তখন YouTube তাদের নিয়মে IP/device তথ্য দেখতে পায়)
-- 🔊 Android app-এ neural voice (Edge TTS) চালু থাকলে শোনার লেখা Microsoft-এর service-এ যেতে পারে; offline voice-এ যায় না
 - Permission মোট ৪টি: INTERNET (update check/download, leaderboard opt-in, Assistant, YouTube class), ACCESS_NETWORK_STATE (online/offline বোঝার জন্য), REQUEST_INSTALL_PACKAGES (app-এর ভিতর থেকে এক চাপে update install), RECORD_AUDIO (শুধু mic বোতাম চাপলে voice-এ প্রশ্ন শোনার জন্য; runtime-এ Allow না করলে mic চলবে না)
 - Update/download-এর আগে version, size, permission ও SHA-256 দেখানো হয়; SHA-256 না মিললে download/install আটকানো হয়
 

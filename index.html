@@ -37,18 +37,17 @@
 </head>
 <body>
 <div class="wrap">
-  <span class="badge">🎓 HSC Commerce • সম্পূর্ণ ফ্রি • Offline চলে</span>
+  <span class="badge">🎓 নতুন Mission Exam Pass 1.0 • সম্পূর্ণ ফ্রি • Offline চলে</span>
   <h1>Mission Exam Pass</h1>
   <p class="sub">HSC Commerce পরীক্ষার প্রস্তুতির ফ্রি app — MCQ, CQ, board pattern mock test, উত্তরসহ মুখস্থ পড়া, সব এক জায়গায়। কোনো টাকা লাগবে না, কোনো account লাগবে না।</p>
 
   <button class="dl" id="dlBtn" onclick="downloadApp()">⬇️ App Download করো (Free)</button>
   <p class="note" id="dlNote">Button চাপলেই APK নামবে • Android phone-এ install করা যাবে</p>
-  <a class="study" href="study.html">🌐 Website-এই পড়ো (install ছাড়া)</a>
-  <p class="note">App install না করেও browser-এই সব পড়া/practice করা যাবে • iPhone-এ website থেকেই পড়ো • Home screen-এ install করলে offline-ও চলবে • Progress এই browser-এই save থাকে</p>
+  <p class="note"><b>পুরোনো Mission Exam Pass থাকলে আগে সেটা uninstall করো</b>, তারপর নতুন 1.0 install করো। সবাই fresh শুরু করবে — পুরোনো progress/backup আসবে না।</p>
   <div class="card"><h2>🤝 সবার জন্য friendly, সম্পূর্ণ ফ্রি</h2><ul>
       <li>সবাই পড়তে পারবে — কোনো account লাগবে না, কোনো টাকা লাগবে না</li>
       <li>কোন তথ্য কোথায় যায় — নিচে <a href="#privacy" style="color:#ffd166">Privacy Policy</a>-তে পরিষ্কার লেখা আছে</li>
-      <li>Android-এ app, iPhone-এ website থেকে পড়া যাবে</li>
+      <li>Android phone-এ নতুন 1.0 app install করে পড়া যাবে</li>
   </ul></div>
 
   <div class="card">
@@ -98,7 +97,6 @@
       <li>💬 Feedback: নিজে লিখে পাঠালে সেই লেখা developer-এর কাছে যায় (Cloudflare Worker হয়ে)</li>
       <li>🤖 Gemini Assistant: প্রশ্ন করলে শুধু সেই প্রশ্নের লেখা Google Gemini-তে যায়; photo-check-এ বেছে নেওয়া ছবি শুধু ওই check-এর জন্য</li>
       <li>▶️ YouTube Class খুললে video/thumbnail YouTube থেকে load হয় — তখন YouTube তাদের নিয়মে IP/device তথ্য দেখতে পায়</li>
-      <li>🔊 Android app-এ neural voice (Edge TTS) চালু থাকলে শোনার লেখা voice বানাতে Microsoft-এর service-এ যেতে পারে; offline voice-এ যায় না</li>
       <li>বিজ্ঞাপন/analytics নেই, তথ্য বিক্রি হয় না</li>
     </ul>
   </div>
@@ -106,7 +104,8 @@
   <div class="card">
     <h2>📲 কিভাবে install করবে</h2>
     <ul class="steps">
-      <li>উপরের হলুদ button চেপে APK download করো</li>
+      <li>পুরোনো Mission Exam Pass থাকলে আগে uninstall করো</li>
+      <li>উপরের হলুদ button চেপে নতুন 1.0 APK download করো</li>
       <li>Download শেষ হলে file-টায় tap করো</li>
       <li>"Install" চাপো — ব্যস, পড়া শুরু!</li>
     </ul>
@@ -151,9 +150,14 @@ async function downloadApp(){
     if(u.protocol!=="https:"||["raw.githubusercontent.com","github.com","mdmunna140804-ai.github.io"].indexOf(u.hostname)<0)throw new Error("bad-host");
     var res=await fetch(v.apkUrl);
     if(!res.ok) throw new Error('fetch failed');
-    var b64=(await res.text()).replace(/\s/g,'');
-    var bin=atob(b64), bytes=new Uint8Array(bin.length);
-    for(var i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
+    var bytes;
+    if(/\.b64(\?|$)/.test(u.pathname)){
+      var b64=(await res.text()).replace(/\s/g,'');
+      var bin=atob(b64); bytes=new Uint8Array(bin.length);
+      for(var i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
+    }else{
+      bytes=new Uint8Array(await res.arrayBuffer());
+    }
     note.textContent='🔒 SHA-256 মিলিয়ে দেখা হচ্ছে…';
     var got=await sha256Hex(bytes.buffer);
     if(got.toLowerCase()!==String(v.sha256).toLowerCase()){

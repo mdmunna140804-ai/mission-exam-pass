@@ -1,9 +1,9 @@
-// Mission Exam Pass service worker (v88)
+// Mission Exam Pass service worker (new 1.0)
 // Precache is tolerant: one missing asset must NOT fail the whole
 // install (previously cache.addAll rejected atomically when the
 // PNG icons 404'd, so offline/installable never worked).
-const CACHE="mission-exam-pass-v88";
-const ASSETS=["./study.html","./study-data-0.txt","./study-data-1.txt","./index.html","./404.html","./manifest.webmanifest","./icon.svg"];
+const CACHE="mission-exam-pass-new-1.0";
+const ASSETS=["./index.html","./404.html","./manifest.webmanifest","./icon.svg"];
 self.addEventListener("install",e=>{
   e.waitUntil(
     caches.open(CACHE)
@@ -32,8 +32,7 @@ self.addEventListener("fetch",e=>{
         // Offline reload / deep link: serve the cached app shell
         // instead of a blank page / browser error.
         if(e.request.mode==="navigate"){
-          return caches.match("./study.html",{ignoreSearch:true})
-            .then(shell=>shell||caches.match("./index.html",{ignoreSearch:true}));
+          return caches.match("./index.html",{ignoreSearch:true});
         }
         return hit;
       });

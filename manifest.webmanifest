@@ -2,7 +2,7 @@
  "name": "Mission Exam Pass",
  "short_name": "Mission Exam Pass",
  "lang": "bn",
- "start_url": "./study.html",
+ "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",
  "background_color": "#07304D",
